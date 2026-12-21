@@ -23,6 +23,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [EmbedCache](https://github.com/Skelf-Research/embedcache) - Rust library and REST API that generates text embeddings locally and caches the results so they are not recomputed (maintained by the list authors' affiliates).
 - [GPTCache](https://github.com/zilliztech/GPTCache) - Semantic cache for LLM responses that returns a stored answer when a new query is similar enough to an earlier one.
 - [LMCache](https://github.com/LMCache/LMCache) - KV cache layer for vLLM and SGLang that stores and reuses attention caches across requests and servers, cutting time to first token.
+- [Mooncake](https://github.com/kvcache-ai/Mooncake) - KV-cache-centric serving architecture with a distributed KV cache store and transfer engine, used with vLLM and SGLang.
 - [RedisVL](https://github.com/redis/redis-vl-python) - Python client for Redis as a vector database, including a semantic cache for LLM responses.
 
 ## Prompt and context compression
