@@ -62,6 +62,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Cost tracking and observability
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway in Go and React with per-key usage metering, prepaid balances, and rate limits.
 - [ccusage](https://github.com/ccusage/ccusage) - Command-line tool that reports token usage and cost for coding agents such as Claude Code from their local logs.
 - [goodput](https://github.com/goodput-dev/goodput) - Command-line client for the Goodput router that reports cost per successful outcome for each workload and the receipt behind each routing decision (maintained by the list authors).
 - [Langfuse](https://github.com/langfuse/langfuse) - LLM engineering platform with tracing, evaluations, prompt management and per-trace token and cost tracking.
