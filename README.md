@@ -28,6 +28,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Prompt and context compression
 
+- [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) - Zero-dependency Rust CLI that compresses LLM prompts and context locally, estimates tokens, dedupes logs, compacts JSON, and tracks usage budgets, with no network or API key required.
 - [KVPress](https://github.com/NVIDIA/kvpress) - Library of KV cache compression methods for Hugging Face transformers, for long contexts on less memory.
 - [LLMLingua](https://github.com/microsoft/LLMLingua) - Prompt compression methods (LLMLingua, LongLLMLingua, LLMLingua-2) that remove low-information tokens before a prompt is sent to a model.
 
